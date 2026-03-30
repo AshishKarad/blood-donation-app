@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Blood Donation</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<h1>🩸 Blood Donation Portal</h1>
+<div class="menu">
+<a href="/donate">Become Donor</a>
+<a href="/request">Request Blood</a>
+<a href="/donors">View Donors</a>
+</div>
+</body>
+</html>

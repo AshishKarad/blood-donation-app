@@ -1,0 +1,35 @@
+from flask import Flask, render_template, request, redirect
+
+app = Flask(__name__)
+
+donors = []
+
+@app.route('/')
+def home():
+    return render_template('index.html')
+
+@app.route('/donate', methods=['GET','POST'])
+def donate():
+    if request.method == 'POST':
+        donor = {
+            "name": request.form['name'],
+            "blood": request.form['blood'],
+            "city": request.form['city'],
+            "phone": request.form['phone']
+        }
+        donors.append(donor)
+        return redirect('/donors')
+    return render_template('donate.html')
+
+@app.route('/request', methods=['GET','POST'])
+def blood_request():
+    if request.method == 'POST':
+        return "<h2>Request submitted! Donors will contact you.</h2><a href='/'>Home</a>"
+    return render_template('request.html')
+
+@app.route('/donors')
+def show_donors():
+    return render_template('donors.html', donors=donors)
+
+if __name__ == "__main__":
+    app.run(host="0.0.0.0", port=5000)

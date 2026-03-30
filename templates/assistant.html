@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Blood Donation AI Assistant</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h2>🤖 Blood Donation AI Assistant</h2>
+
+    <form method="post">
+        <input name="message" placeholder="Ask about blood donation..." style="width:300px;" required>
+        <button type="submit">Ask</button>
+    </form>
+
+    {% if reply %}
+    <h3>AI Response:</h3>
+    <p>{{ reply }}</p>
+    {% endif %}
+
+    <br>
+    <a href="/">⬅ Back Home</a>
+</body>
+</html>

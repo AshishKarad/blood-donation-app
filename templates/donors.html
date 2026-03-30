@@ -1,0 +1,7 @@
+<h2>Available Donors</h2>
+<ul>
+{% for donor in donors %}
+<li>{{ donor.name }} - {{ donor.blood }} - {{ donor.city }} - {{ donor.phone }}</li>
+{% endfor %}
+</ul>
+<a href="/">Back</a>
