@@ -53,7 +53,6 @@ docker run -d -p 5000:5000 blood-app
 
 ## 📊 Architecture Diagram
 
-```mermaid
 graph TD;
     A[User] --> B[Nginx Reverse Proxy];
     B --> C[Flask App (Gunicorn)];
@@ -63,7 +62,8 @@ graph TD;
     F[GitHub Repo] --> G[Jenkins CI/CD];
     G --> H[Docker Build];
     H --> D;
-```
+
+
 
 🔄 CI/CD Pipeline
 Jenkins pipeline used for build, test, and deployment
