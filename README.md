@@ -52,16 +52,17 @@ Run Container
 docker run -d -p 5000:5000 blood-app
 
 ## 📊 Architecture Diagram
-```mermaid
-graph LR
-    A[User] --> B[Nginx Reverse Proxy]
-    B --> C[Flask App (Gunicorn)]
-    C --> D[Docker Container]
-    D --> E[AWS EC2]
 
-    F[GitHub Repo] --> G[Jenkins CI/CD]
-    G --> H[Docker Build]
-    H --> D
+```mermaid
+graph TD;
+    A[User] --> B[Nginx Reverse Proxy];
+    B --> C[Flask App (Gunicorn)];
+    C --> D[Docker Container];
+    D --> E[AWS EC2];
+
+    F[GitHub Repo] --> G[Jenkins CI/CD];
+    G --> H[Docker Build];
+    H --> D;
 ```
 
 🔄 CI/CD Pipeline
